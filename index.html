@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Univers Cake  </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+
+    <!-- NAV -->
+    <header id="navbar">
+      <div class="nav-inner">
+        <div class="logo">
+          <span class="logo-main">Univers Cake<span class="logo-heart"></span></span>
+          <span class="logo-sub"></span>
+        </div>
+        <nav class="nav-links">
+          <a href="#home" data-key="nav_home">Acasa</a>
+          <a href="#produse" data-key="nav_products">Produse</a>
+          <a href="#portfolio" data-key="nav_portfolio">Portofoliu</a>
+          <a href="#contact" data-key="nav_contact">Contact</a>
+        </nav>
+        <div class="lang-selector">
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="ar">AR</button>
+        </div>
+        <button class="cart-btn" id="cartBtn" onclick="openCart()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-tagline" data-key="hero_tagline">Produsele noastre sunt create special</p>
+        <h1 class="hero-title">Univers<br/><em>Cake</em></h1>
+        <p class="hero-sub" data-key="hero_sub">Rasfatati-va cu cele mai delicioase prajituri si dulciuri,<br/>preparate cu dragoste in laboratorul nostru artizanal.</p>
+        <a href="#produse" class="btn-primary" data-key="hero_btn">Descopera Produsele</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cupcake" />
+        <img src="https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Raspberries" class="hero-fruit" />
+      </div>
+    </section>
+
+    <!-- SCALLOP DIVIDER -->
+    <div class="scallop-divider"></div>
+
+    <!-- CATEGORIES -->
+    <section id="produse" class="categories-section">
+      <div class="section-header">
+        <span class="section-deco">✦</span>
+        <h2 data-key="cat_title">Produse</h2>
+        <span class="section-deco">✦</span>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" onclick="filterProducts('candy')">
+          <div class="cat-img-wrap">
+            <img src="https://images.pexels.com/photos/1414234/pexels-photo-1414234.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Candy Bar" />
+          </div>
+          <h3 data-key="cat_candy">Candy Bar</h3>
+          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
+          <button class="btn-outline" data-key="cat_btn">Descopera</button>
+        </div>
+        <div class="category-card" onclick="filterProducts('mini')">
+          <div class="cat-img-wrap">
+            <img src="https://images.pexels.com/photos/1464231/pexels-photo-1464231.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Miniprajituri" />
+          </div>
+          <h3 data-key="cat_mini">Miniprajituri</h3>
+          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
+          <button class="btn-outline" data-key="cat_btn">Descopera</button>
+        </div>
+        <div class="category-card" onclick="filterProducts('tort')">
+          <div class="cat-img-wrap">
+            <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Prajituri" />
+          </div>
+          <h3 data-key="cat_tort">Prajituri</h3>
+          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
+          <button class="btn-outline" data-key="cat_btn">Descopera</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="portfolio" class="products-section">
+      <div class="section-header">
+        <span class="section-deco">✦</span>
+        <h2 data-key="port_title">Portofoliu Produse</h2>
+        <span class="section-deco">✦</span>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-key="filter_all">Toate</button>
+        <button class="filter-btn" data-filter="candy" data-key="filter_candy">Candy Bar</button>
+        <button class="filter-btn" data-filter="mini" data-key="filter_mini">Miniprajituri</button>
+        <button class="filter-btn" data-filter="tort" data-key="filter_tort">Prajituri</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- INFO BANNER -->
+    <section class="info-banner">
+      <div class="info-banner-inner">
+        <div class="info-logo-block">
+          <p class="info-brand">Univers Cake</p>
+          <p data-key="info_desc">Cu atenta supraveghere a maestrului in arta culinara, produsele sunt create pentru a corespunde si a transforma visele dumneavoastra intr-o realitate delicioasa.</p>
+        </div>
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">🚚</div>
+            <div>
+              <h4 data-key="info_transport">Transport</h4>
+              <p data-key="info_transport_desc">Livrare rapida si sigura direct la usa dumneavoastra.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🎁</div>
+            <div>
+              <h4 data-key="info_packaging">Ambalare</h4>
+              <p data-key="info_packaging_desc">La cerere ambalaje speciale artizanale din cele mai frumoase.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">⭐</div>
+            <div>
+              <h4 data-key="info_quality">Calitate</h4>
+              <p data-key="info_quality_desc">Ingrediente premium selectionate cu grija pentru fiecare produs.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4 data-key="info_hours">Program</h4>
+              <p data-key="info_hours_desc">Luni–Vineri: 9:00–21:00<br/>Sam–Dum: 9:00–21:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4 data-key="footer_surprize">Surprize</h4>
+          <p data-key="footer_surprize_desc">Fa o surpriza celor dragi! Alege un DRC, achizitioneaza si mai primesti tortul la adresa dorita. Servicii reale in fiecare zi.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-key="footer_contact">Contact</h4>
+          <p data-key="footer_contact_info">Str. Strada Godescu, nr. 17<br/>Tel: 0748.278.237<br/>Email: Univers Cake@yahoo.com</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-key="footer_order">Comanda Rapida</h4>
+          <form class="footer-form" id="footerForm">
+            <input type="text" placeholder="Nume" data-placeholder="footer_form_name" required />
+            <input type="email" placeholder="Email" data-placeholder="footer_form_email" required />
+            <input type="text" placeholder="Mesaj" data-placeholder="footer_form_message" />
+            <button type="submit" class="btn-primary small" data-key="footer_form_btn">Trimite</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-key="footer_copyright">&copy; 2026 Univers Cake. Toate drepturile rezervate.</p>
+      </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3 data-key="cart_title">Cosul meu</h3>
+        <button class="cart-close" id="cartClose">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="cart-empty" data-key="cart_empty">Cosul este gol.</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span data-key="cart_total_label">Total:</span>
+          <span id="cartTotal">0.00 DH</span>
+        </div>
+        <button class="btn-primary full" id="checkoutBtn" data-key="cart_checkout">Comanda acum</button>
+      </div>
+    </aside>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script type="module">
+      import('./main.js');
+    </script>
+  </body>
+</html>
