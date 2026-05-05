@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script src="https://www.paypal.com/sdk/js?client-id=AT4VbWO5gkDfahCjpE81mf_GDupiaFBHb3tvtazvVXS9hFiXym_mHkOyhoHoHFNYrKlRmU-pTs-QScUV&currency=USD&disable-funding=paypal"></script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Univers Cake  </title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/style.css" />
     <meta property="og:image" content="https://bolt.new/static/og_default.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -19,16 +20,26 @@
     <header id="navbar">
       <div class="nav-inner">
         <div class="logo">
-          <span class="logo-main">Univers Cake<span class="logo-heart"></span></span>
-          <span class="logo-sub"></span>
+          <img src="/logo.png" alt="Univers Cake logo" class="logo-img" />
+          <div>
+            <span class="logo-main">Univers Cake<span class="logo-heart"></span></span>
+            <span class="logo-sub"></span>
+          </div>
         </div>
+        <button class="mobile-menu-btn" aria-expanded="false" aria-label="Open menu">
+          <span></span>
+        </button>
         <nav class="nav-links">
           <a href="#home" data-key="nav_home">Acasa</a>
-          <a href="#produse" data-key="nav_products">Produse</a>
-          <a href="#portfolio" data-key="nav_portfolio">Portofoliu</a>
+          <a href="#portfolio" data-key="nav_products">Produse</a>
           <a href="#contact" data-key="nav_contact">Contact</a>
+          <div class="lang-selector">
+            <button class="lang-btn" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="fr">FR</button>
+            <button class="lang-btn" data-lang="ar">AR</button>
+          </div>
         </nav>
-        <div class="lang-selector">
+        <div class="lang-selector lang-selector-desktop">
           <button class="lang-btn" data-lang="en">EN</button>
           <button class="lang-btn" data-lang="fr">FR</button>
           <button class="lang-btn" data-lang="ar">AR</button>
@@ -44,53 +55,17 @@
     <section id="home" class="hero">
       <div class="hero-content">
         <p class="hero-tagline" data-key="hero_tagline">Produsele noastre sunt create special</p>
+        <img class="hero-logo" src="/logo.png" alt="Univers Cake logo" />
         <h1 class="hero-title">Univers<br/><em>Cake</em></h1>
         <p class="hero-sub" data-key="hero_sub">Rasfatati-va cu cele mai delicioase prajituri si dulciuri,<br/>preparate cu dragoste in laboratorul nostru artizanal.</p>
         <a href="#produse" class="btn-primary" data-key="hero_btn">Descopera Produsele</a>
       </div>
       <div class="hero-image">
         <img src="https://images.pexels.com/photos/1028714/pexels-photo-1028714.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cupcake" />
-        <img src="https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Raspberries" class="hero-fruit" />
       </div>
     </section>
 
-    <!-- SCALLOP DIVIDER -->
-    <div class="scallop-divider"></div>
 
-    <!-- CATEGORIES -->
-    <section id="produse" class="categories-section">
-      <div class="section-header">
-        <span class="section-deco">✦</span>
-        <h2 data-key="cat_title">Produse</h2>
-        <span class="section-deco">✦</span>
-      </div>
-      <div class="categories-grid">
-        <div class="category-card" onclick="filterProducts('candy')">
-          <div class="cat-img-wrap">
-            <img src="https://images.pexels.com/photos/1414234/pexels-photo-1414234.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Candy Bar" />
-          </div>
-          <h3 data-key="cat_candy">Candy Bar</h3>
-          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
-          <button class="btn-outline" data-key="cat_btn">Descopera</button>
-        </div>
-        <div class="category-card" onclick="filterProducts('mini')">
-          <div class="cat-img-wrap">
-            <img src="https://images.pexels.com/photos/1464231/pexels-photo-1464231.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Miniprajituri" />
-          </div>
-          <h3 data-key="cat_mini">Miniprajituri</h3>
-          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
-          <button class="btn-outline" data-key="cat_btn">Descopera</button>
-        </div>
-        <div class="category-card" onclick="filterProducts('tort')">
-          <div class="cat-img-wrap">
-            <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Prajituri" />
-          </div>
-          <h3 data-key="cat_tort">Prajituri</h3>
-          <p data-key="cat_desc">Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.</p>
-          <button class="btn-outline" data-key="cat_btn">Descopera</button>
-        </div>
-      </div>
-    </section>
 
     <!-- PRODUCTS -->
     <section id="portfolio" class="products-section">
@@ -116,13 +91,6 @@
           <p data-key="info_desc">Cu atenta supraveghere a maestrului in arta culinara, produsele sunt create pentru a corespunde si a transforma visele dumneavoastra intr-o realitate delicioasa.</p>
         </div>
         <div class="info-items">
-          <div class="info-item">
-            <div class="info-icon">🚚</div>
-            <div>
-              <h4 data-key="info_transport">Transport</h4>
-              <p data-key="info_transport_desc">Livrare rapida si sigura direct la usa dumneavoastra.</p>
-            </div>
-          </div>
           <div class="info-item">
             <div class="info-icon">🎁</div>
             <div>
@@ -160,17 +128,19 @@
           <p data-key="footer_contact_info">Str. Strada Godescu, nr. 17<br/>Tel: 0748.278.237<br/>Email: Univers Cake@yahoo.com</p>
         </div>
         <div class="footer-col">
-          <h4 data-key="footer_order">Comanda Rapida</h4>
-          <form class="footer-form" id="footerForm">
-            <input type="text" placeholder="Nume" data-placeholder="footer_form_name" required />
-            <input type="email" placeholder="Email" data-placeholder="footer_form_email" required />
-            <input type="text" placeholder="Mesaj" data-placeholder="footer_form_message" />
-            <button type="submit" class="btn-primary small" data-key="footer_form_btn">Trimite</button>
+          <h4 data-key="footer_order">Quick Order</h4>
+          <form class="footer-form" id="footerForm"
+      action="https://formspree.io/f/mpqbpydd"
+      method="POST">
+            <input type="text" name="NAME" data-placeholder="footer_form_name" required />
+            <input type="email" name="email" data-placeholder="footer_form_email" required />
+            <input type="text" name="message" data-placeholder="footer_form_message" />
+            <button type="submit" class="btn-primary small" data-key="footer_form_btn">Send</button>
           </form>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-key="footer_copyright">&copy; 2026 Univers Cake. Toate drepturile rezervate.</p>
+        <p data-key="footer_copyright">&copy; 2026 Univers Cake. All rights reserved.</p>
       </div>
     </footer>
 
@@ -178,26 +148,153 @@
     <div class="cart-overlay" id="cartOverlay"></div>
     <aside class="cart-sidebar" id="cartSidebar">
       <div class="cart-header">
-        <h3 data-key="cart_title">Cosul meu</h3>
+        <h3 data-key="cart_title">My Cart</h3>
         <button class="cart-close" id="cartClose">&times;</button>
       </div>
       <div class="cart-items" id="cartItems">
-        <p class="cart-empty" data-key="cart_empty">Cosul este gol.</p>
+        <p class="cart-empty" data-key="cart_empty">Your cart is empty.</p>
       </div>
       <div class="cart-footer">
         <div class="cart-total">
           <span data-key="cart_total_label">Total:</span>
           <span id="cartTotal">0.00 DH</span>
         </div>
-        <button class="btn-primary full" id="checkoutBtn" data-key="cart_checkout">Comanda acum</button>
+        <button class="btn-primary full" id="checkoutBtn" data-key="cart_checkout">Order Now</button>
       </div>
     </aside>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="checkout-overlay" id="checkoutOverlay"></div>
+    <div class="checkout-modal" id="checkoutModal">
+      <div class="checkout-header">
+        <h3 data-key="checkout_title">Finalizare comanda</h3>
+        <button class="checkout-close" id="checkoutClose">&times;</button>
+      </div>
+      <div class="checkout-content">
+        <div class="checkout-summary">
+          <h4 data-key="checkout_summary">Sumar comanda</h4>
+          <div id="checkoutItems"></div>
+          <div class="checkout-total">
+            <span data-key="cart_total_label">Total:</span>
+            <span id="checkoutTotal">0.00 DH</span>
+          </div>
+        </div>
+        <form class="checkout-form" id="checkoutForm">
+          <h4 data-key="checkout_info">Informatii de livrare</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName" data-key="checkout_first_name">Prenume</label>
+              <input type="text" id="firstName" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName" data-key="checkout_last_name">Nume</label>
+              <input type="text" id="lastName" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email" data-key="checkout_email">Email</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone" data-key="checkout_phone">Telefon</label>
+            <input type="tel" id="phone" required>
+          </div>
+          <div class="form-group">
+            <label for="address" data-key="checkout_address">Adresa</label>
+            <textarea id="address" required></textarea>
+          </div>
+
+          <h4 data-key="checkout_payment">Metoda de plata</h4>
+          <div class="payment-methods">
+            <label class="payment-method">
+              <input type="radio" name="payment" value="card" checked>
+              <span data-key="checkout_card">Card bancar</span>
+            </label>
+            <label class="payment-method">
+              <input type="radio" name="payment" value="paypal">
+              <span>PayPal</span>
+            </label>
+          </div>
+
+          <div id="paypal-button-container" style="display: none; margin: 20px 0;"></div>
+
+          <div class="card-details" id="cardDetails">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cardNumber" data-key="checkout_card_number">Numar card</label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="expiryDate" data-key="checkout_expiry">Data expirare</label>
+                <input type="text" id="expiryDate" placeholder="MM/YY" maxlength="5">
+              </div>
+              <div class="form-group">
+                <label for="cvv" data-key="checkout_cvv">CVV</label>
+                <input type="text" id="cvv" placeholder="123" maxlength="4">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cardName" data-key="checkout_card_name">Nume pe card</label>
+              <input type="text" id="cardName" placeholder="JOHN DOE">
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary full" data-key="checkout_pay">Plateste acum</button>
+        </form>
+      </div>
+    </div>
 
     <!-- TOAST -->
     <div class="toast" id="toast"></div>
 
     <script type="module">
       import('./main.js');
+    </script>
+
+    <script>
+      // PayPal Button Logic
+      const paymentRadios = document.querySelectorAll('input[name="payment"]');
+      const paypalContainer = document.getElementById('paypal-button-container');
+      const cardDetails = document.getElementById('cardDetails');
+
+      paymentRadios.forEach(radio => {
+        radio.addEventListener('change', function() {
+          if (this.value === 'paypal') {
+            paypalContainer.style.display = 'block';
+            cardDetails.style.display = 'none';
+          } else {
+            paypalContainer.style.display = 'none';
+            cardDetails.style.display = 'block';
+          }
+        });
+      });
+
+      // Initialize PayPal button
+      paypal.Buttons({
+        createOrder: (data, actions) => {
+          const checkoutTotal = document.getElementById('checkoutTotal').textContent;
+          const total = parseFloat(checkoutTotal.replace(/[^\d.]/g, ''));
+          
+          return actions.order.create({
+            purchase_units: [{
+              amount: {
+                value: total.toFixed(2)
+              }
+            }]
+          });
+        },
+        onApprove: (data, actions) => {
+          return actions.order.capture().then(() => {
+            cart = [];
+            saveCart();
+            updateCartUI();
+            closeCheckout();
+            showToast("Payment successful!");
+          });
+        }
+      }).render('#paypal-button-container');
     </script>
   </body>
 </html>

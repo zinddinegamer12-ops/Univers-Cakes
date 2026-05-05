@@ -1,84 +1,4 @@
 const translations = {
-  ro: {
-    // Navigation
-    nav_home: 'Acasa',
-    nav_products: 'Produse',
-    nav_portfolio: 'Portofoliu',
-    nav_contact: 'Contact',
-
-    // Hero
-    hero_tagline: 'Produsele noastre sunt create special',
-    hero_sub: 'Rasfatati-va cu cele mai delicioase prajituri si dulciuri,<br/>preparate cu dragoste in laboratorul nostru artizanal.',
-    hero_btn: 'Descopera Produsele',
-
-    // Categories
-    cat_title: 'Produse',
-    cat_candy: 'Candy Bar',
-    cat_mini: 'Miniprajituri',
-    cat_tort: 'Prajituri',
-    cat_desc: 'Sub atenta supraveghere a maestrului in arta culinara, intr-o linie in laboratorul cofetariei.',
-    cat_btn: 'Descopera',
-
-    // Portfolio
-    port_title: 'Portofoliu Produse',
-    filter_all: 'Toate',
-    filter_candy: 'Candy Bar',
-    filter_mini: 'Miniprajituri',
-    filter_tort: 'Prajituri',
-
-    // Info Banner
-    info_desc: 'Cu atenta supraveghere a maestrului in arta culinara, produsele sunt create pentru a corespunde si a transforma visele dumneavoastra intr-o realitate delicioasa.',
-    info_transport: 'Transport',
-    info_transport_desc: 'Livrare rapida si sigura direct la usa dumneavoastra.',
-    info_packaging: 'Ambalare',
-    info_packaging_desc: 'La cerere ambalaje speciale artizanale din cele mai frumoase.',
-    info_quality: 'Calitate',
-    info_quality_desc: 'Ingrediente premium selectionate cu grija pentru fiecare produs.',
-    info_hours: 'Program',
-    info_hours_desc: 'Luni–Vineri: 9:00–21:00<br/>Sam–Dum: 9:00–21:00',
-
-    // Footer
-    footer_surprize: 'Surprize',
-    footer_surprize_desc: 'Fa o surpriza celor dragi! Alege un DRC, achizitioneaza si mai primesti tortul la adresa dorita. Servicii reale in fiecare zi.',
-    footer_contact: 'Contact',
-    footer_contact_info: 'Str. Strada Godescu, nr. 17<br/>Tel: 0748.278.237<br/>Email: marabou@yahoo.com',
-    footer_order: 'Comanda Rapida',
-    footer_form_name: 'Nume',
-    footer_form_email: 'Email',
-    footer_form_message: 'Mesaj',
-    footer_form_btn: 'Trimite',
-    footer_copyright: '© 2026 Cofetaria Marabou. Toate drepturile rezervate.',
-
-    // Cart
-    cart_title: 'Cosul meu',
-    cart_empty: 'Cosul este gol.',
-    cart_total_label: 'Total:',
-    cart_checkout: 'Comanda acum',
-
-    // Products
-    product_candy_rosu: 'Candy Cupcake Rosu',
-    product_candy_rosu_desc: 'Cupcake cu crema de zmeura si decor candy bar colorat.',
-    product_candy_bar: 'Candy Bar Colorat',
-    product_candy_bar_desc: 'Asortiment de bomboane artizanale cu arome naturale de fructe.',
-    product_mini_lamaie: 'Miniprajitura Lamaie',
-    product_mini_lamaie_desc: 'Miniprajitura cu crema de lamaie si glazura delicata.',
-    product_ecler: 'Ecler cu Vanilie',
-    product_ecler_desc: 'Ecler clasic cu crema de vanilie si ciocolata belgiana.',
-    product_tort_choc: 'Tort Ciocolata Negra',
-    product_tort_choc_desc: 'Tort cu straturi de blat de ciocolata si mousse de cacao.',
-    product_tort_fructe: 'Tort Fructe de Padure',
-    product_tort_fructe_desc: 'Tort cu crema de mascarpone si fructe de padure proaspete.',
-    product_macaron: 'Macaron Roz',
-    product_macaron_desc: 'Macaron francez cu ganache de trandafir si crema de zmeura.',
-    product_caramel: 'Caramel cu Sare',
-    product_caramel_desc: 'Praline artizanale cu caramel sarat si ciocolata cu lapte.',
-
-    // Messages
-    msg_added_to_cart: 'adaugat in cos!',
-    msg_order_success: 'Comanda plasata! Va multumim!',
-    msg_cart_empty: 'Cosul este gol!',
-    msg_form_sent: 'Mesajul a fost trimis! Va vom contacta curand.',
-  },
   en: {
     nav_home: 'Home',
     nav_products: 'Products',
@@ -96,15 +16,15 @@ const translations = {
     cat_desc: 'Carefully prepared under the supervision of our master baker in our pastry laboratory.',
     cat_btn: 'Discover',
 
-    port_title: 'Product Portfolio',
+    port_title: 'Products',
+    products_hero_sub: 'Discover our entire collection of delicious creations',
     filter_all: 'All',
     filter_candy: 'Candy Bar',
     filter_mini: 'Mini Pastries',
     filter_tort: 'Cakes',
+    see_all: 'See All',
 
     info_desc: 'Under the careful supervision of our master baker, our products are created to satisfy and transform your dreams into delicious reality.',
-    info_transport: 'Delivery',
-    info_transport_desc: 'Fast and safe delivery right to your door.',
     info_packaging: 'Packaging',
     info_packaging_desc: 'Special artisanal packaging on request.',
     info_quality: 'Quality',
@@ -127,6 +47,23 @@ const translations = {
     cart_empty: 'Your cart is empty.',
     cart_total_label: 'Total:',
     cart_checkout: 'Order Now',
+
+    // Checkout
+    checkout_title: 'Checkout',
+    checkout_summary: 'Order Summary',
+    checkout_info: 'Delivery Information',
+    checkout_first_name: 'First Name',
+    checkout_last_name: 'Last Name',
+    checkout_email: 'Email',
+    checkout_phone: 'Phone',
+    checkout_address: 'Address',
+    checkout_payment: 'Payment Method',
+    checkout_card: 'Credit Card',
+    checkout_card_number: 'Card Number',
+    checkout_expiry: 'Expiry Date',
+    checkout_cvv: 'CVV',
+    checkout_card_name: 'Name on Card',
+    checkout_pay: 'Pay Now',
 
     product_candy_rosu: 'Red Candy Cupcake',
     product_candy_rosu_desc: 'Cupcake with raspberry cream and colorful candy bar decoration.',
@@ -167,15 +104,15 @@ const translations = {
     cat_desc: 'Soigneusement préparés sous la supervision de notre pâtissier maître dans notre laboratoire.',
     cat_btn: 'Découvrir',
 
-    port_title: 'Portfolio Produits',
+    port_title: 'Produits',
+    products_hero_sub: 'Découvrez toute notre collection de délicieuses créations',
     filter_all: 'Tous',
     filter_candy: 'Candy Bar',
     filter_mini: 'Mini Pâtisseries',
     filter_tort: 'Gâteaux',
+    see_all: 'Voir Tous',
 
     info_desc: 'Sous la supervision attentive de notre maître pâtissier, nos produits sont créés pour satisfaire et transformer vos rêves en réalité délicieuse.',
-    info_transport: 'Livraison',
-    info_transport_desc: 'Livraison rapide et sécurisée directement à votre porte.',
     info_packaging: 'Emballage',
     info_packaging_desc: 'Emballage artisanal spécial sur demande.',
     info_quality: 'Qualité',
@@ -198,6 +135,23 @@ const translations = {
     cart_empty: 'Votre panier est vide.',
     cart_total_label: 'Total:',
     cart_checkout: 'Commander Maintenant',
+
+    // Checkout
+    checkout_title: 'Finaliser la commande',
+    checkout_summary: 'Résumé de commande',
+    checkout_info: 'Informations de livraison',
+    checkout_first_name: 'Prénom',
+    checkout_last_name: 'Nom',
+    checkout_email: 'Email',
+    checkout_phone: 'Téléphone',
+    checkout_address: 'Adresse',
+    checkout_payment: 'Méthode de paiement',
+    checkout_card: 'Carte bancaire',
+    checkout_card_number: 'Numéro de carte',
+    checkout_expiry: 'Date d\'expiration',
+    checkout_cvv: 'CVV',
+    checkout_card_name: 'Nom sur la carte',
+    checkout_pay: 'Payer maintenant',
 
     product_candy_rosu: 'Cupcake Candy Rouille',
     product_candy_rosu_desc: 'Cupcake avec crème framboise et décoration candy bar colorée.',
@@ -239,14 +193,14 @@ const translations = {
     cat_btn: 'اكتشف',
 
     port_title: 'محفظة المنتجات',
+    products_hero_sub: 'اكتشف مجموعتنا الكاملة من الإبداعات اللذيذة',
     filter_all: 'الكل',
     filter_candy: 'حلوى بار',
     filter_mini: 'الحلويات الصغيرة',
     filter_tort: 'الكعك',
+    see_all: 'عرض الكل',
 
     info_desc: 'تحت إشراف خبير الحلويات لدينا، يتم إنشاء منتجاتنا لترضيك وتحول أحلامك إلى حقيقة لذيذة.',
-    info_transport: 'التوصيل',
-    info_transport_desc: 'توصيل سريع وآمن مباشرة إلى منزلك.',
     info_packaging: 'التغليف',
     info_packaging_desc: 'تغليف حرفي خاص حسب الطلب.',
     info_quality: 'الجودة',
@@ -257,7 +211,7 @@ const translations = {
     footer_surprize: 'هدايا',
     footer_surprize_desc: 'اجعل أحبائك سعداء! اختر كعكة خاصة وأرسلها. خدمة حقيقية كل يوم.',
     footer_contact: 'اتصل',
-    footer_contact_info: 'شارع جودسكو، رقم 17<br/>الهاتف: 0748.278.237<br/>البريد الإلكتروني: Univers Cake@yahoo.com',
+    footer_contact_info: 'شارع جودسكو، رقم 17<br/>الهاتف: 0748.278.237<br/>البريد الإلكتروني: UniversCake@yahoo.com',
     footer_order: 'طلب سريع',
     footer_form_name: 'الاسم',
     footer_form_email: 'البريد الإلكتروني',
@@ -269,6 +223,23 @@ const translations = {
     cart_empty: 'سلتك فارغة.',
     cart_total_label: 'الإجمالي:',
     cart_checkout: 'اطلب الآن',
+
+    // Checkout
+    checkout_title: 'إتمام الطلب',
+    checkout_summary: 'ملخص الطلب',
+    checkout_info: 'معلومات التوصيل',
+    checkout_first_name: 'الاسم الأول',
+    checkout_last_name: 'اسم العائلة',
+    checkout_email: 'البريد الإلكتروني',
+    checkout_phone: 'الهاتف',
+    checkout_address: 'العنوان',
+    checkout_payment: 'طريقة الدفع',
+    checkout_card: 'البطاقة الائتمانية',
+    checkout_card_number: 'رقم البطاقة',
+    checkout_expiry: 'تاريخ الانتهاء',
+    checkout_cvv: 'CVV',
+    checkout_card_name: 'الاسم على البطاقة',
+    checkout_pay: 'ادفع الآن',
 
     product_candy_rosu: 'كب كيك الحلوى الأحمر',
     product_candy_rosu_desc: 'كب كيك مع كريمة التوت وديكور حلوى بار ملون.',
@@ -294,8 +265,8 @@ const translations = {
   }
 };
 
-export function getTranslation(key, lang = 'ro') {
-  return translations[lang]?.[key] || translations.ro[key] || key;
+export function getTranslation(key, lang = 'fr') {
+  return translations[lang]?.[key] || translations.fr[key] || key;
 }
 
 export function translate(lang) {
@@ -320,6 +291,6 @@ export function translate(lang) {
 }
 
 export function initLanguage() {
-  const savedLang = localStorage.getItem('marabou_lang') || 'ro';
+  const savedLang = localStorage.getItem('marabou_lang') || 'fr';
   translate(savedLang);
 }
